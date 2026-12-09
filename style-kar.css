@@ -1,0 +1,55 @@
+/* starting global styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: monotype corsiva;
+}
+
+/* body styles */
+
+body {
+  background: linear-gradient(
+    120deg,
+    rgb(33, 196, 255),
+    rgb(10, 255, 129),
+    rgb(255, 19, 231)
+  );
+  height: 10px;
+}
+
+/* start div styles */
+#divition {
+  background: white;
+  width: 200px;
+  margin: 20px;
+  width: 300px;
+  height: 250px;
+  text-align: center;
+  border-radius: 15px;
+  margin: 0 auto;
+  box-shadow: 10000px;
+  padding: 20px;
+}
+
+/* starting styles btn */
+
+#divition .style-btn{
+    width: 80%;
+    border-radius: 20px;
+    border: none;
+    box-shadow: 85000px;
+}
+
+#divition .style-btn:hover{
+    cursor: pointer;
+    background: #bababa;
+}
+
+/* START styles footer */
+
+.footer-copyright{
+    text-align: center;
+    margin: 50px;
+    padding: 20px;
+}
